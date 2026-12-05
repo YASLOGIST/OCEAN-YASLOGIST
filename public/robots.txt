@@ -7,4 +7,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ocean.yaslogist.me/sitemap.xml
+Sitemap: https://ocean.yaslogist.com/sitemap.xml

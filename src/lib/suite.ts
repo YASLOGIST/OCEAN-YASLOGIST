@@ -16,10 +16,10 @@ export type SurfaceId = "hub" | "land" | "ocean" | "air";
    still point a checkout at a local multi-app proxy with explicit VITE_*_URL
    values, without shipping localhost as product behaviour. */
 const URLS = {
-  hub: import.meta.env.VITE_HUB_URL || "https://yaslogist.me",
-  land: import.meta.env.VITE_LAND_URL || "https://land.yaslogist.me",
-  ocean: import.meta.env.VITE_OCEAN_URL || "https://ocean.yaslogist.me",
-  air: import.meta.env.VITE_AIR_URL || "https://air.yaslogist.me",
+  hub: import.meta.env.VITE_HUB_URL || "https://www.yaslogist.com",
+  land: import.meta.env.VITE_LAND_URL || "https://land.yaslogist.com",
+  ocean: import.meta.env.VITE_OCEAN_URL || "https://ocean.yaslogist.com",
+  air: import.meta.env.VITE_AIR_URL || "https://air.yaslogist.com",
 } as const;
 
 export type Surface = {

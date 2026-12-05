@@ -11,7 +11,8 @@
     "typecheck": "tsc --noEmit",
     "check:bundle": "node scripts/check-bundle.mjs",
     "test:bundle-guard": "node scripts/test-bundle-guard.mjs",
-    "gate": "npm run typecheck && npm run test && npm run build && npm run check:bundle && npm run test:bundle-guard"
+    "gate": "npm run check:canonical && npm run typecheck && npm run test && npm run build && npm run check:bundle && npm run test:bundle-guard",
+    "check:canonical": "node scripts/check-canonical.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
